@@ -10,7 +10,7 @@ bsnes v073
 
 The rightmost value is the timer value. 
 
-Note that it is the difference in timers between tests that is important.
+Timer unit is dot clock.
 
 ![test_abs](https://user-images.githubusercontent.com/37920078/196845216-c2ffefa7-d269-4756-a0c0-3173c38d20b0.png)
 ![test_abs_idx_x](https://user-images.githubusercontent.com/37920078/196845218-a60832e3-44c2-4e21-acee-aaf8561d95c5.png)
